@@ -1,0 +1,30 @@
+# build
+build/
+CMakeFiles/
+CMakeCache.txt
+
+# binaries
+*.exe
+*.dll
+*.obj
+*.pdb
+*.ilk
+
+# results
+results/
+plots/
+tables/
+steps.csv
+tracks.csv
+
+# python
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# system
+.DS_Store
+Thumbs.db

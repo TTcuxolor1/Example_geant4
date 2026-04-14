@@ -1,0 +1,13 @@
+/control/verbose 1
+/run/verbose 1
+/event/verbose 0
+/tracking/verbose 0
+
+/run/initialize
+
+/gun/particle proton
+/gun/energy 5 MeV
+/gun/position 0 0 -100 um
+/gun/direction 0 0 1
+
+/run/beamOn 1
